@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Ma Shan Zheng', cursive, 'ZCOOL XiaoWei', sans-serif;
+    background: linear-gradient(135deg, #ffb6c1 0%, #fff8dc 50%, #e6e6fa 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #8b4513;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.page.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 封面页样式 */
+.cover-container {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    animation: fadeInUp 1s ease-out;
+}
+
+.cover-header {
+    margin-bottom: 40px;
+}
+
+.site-title {
+    font-size: 2.8rem;
+    color: #ff6b95;
+    text-shadow: 3px 3px 6px rgba(255, 182, 193, 0.3);
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    animation: bounceIn 1s ease-out 0.5s both;
+}
+
+.counter-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 40px 0;
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.2);
+    border: 2px solid #ffd700;
+    animation: slideInUp 1s ease-out 0.8s both;
+}
+
+.counter-title {
+    font-size: 1.4rem;
+    color: #ff6b95;
+    margin-bottom: 15px;
+}
+
+.days-counter {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #ff6b95;
+    text-shadow: 2px 2px 4px rgba(255, 182, 193, 0.3);
+    margin: 10px 0;
+}
+
+.counter-label {
+    font-size: 1.2rem;
+    color: #8b4513;
+}
+
+.love-quote {
+    margin: 30px 0;
+    animation: fadeIn 1s ease-out 1.2s both;
+}
+
+.quote-text {
+    font-size: 1.3rem;
+    color: #8b4513;
+    font-style: italic;
+    line-height: 1.6;
+    padding: 0 20px;
+}
+
+.unlock-btn {
+    background: linear-gradient(135deg, #ff6b95, #ff8eb4);
+    border: none;
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 107, 149, 0.3);
+    animation: pulse 2s infinite 1.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.unlock-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 107, 149, 0.4);
+    background: linear-gradient(135deg, #ff8eb4, #ff6b95);
+}
+
+.btn-icon {
+    font-size: 1.4rem;
+}
+
+.cover-footer {
+    margin-top: 50px;
+    animation: fadeIn 1s ease-out 1.8s both;
+}
+
+.secret-code {
+    font-size: 0.9rem;
+    color: rgba(139, 69, 19, 0.6);
+    opacity: 0.7;
+}
+
+/* 未来期许馆页样式 */
+.expectations-container {
+    max-width: 800px;
+    width: 100%;
+    animation: fadeInUp 1s ease-out;
+}
+
+.expectations-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.expectations-title {
+    font-size: 2.5rem;
+    color: #ff6b95;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(255, 182, 193, 0.3);
+}
+
+.expectations-subtitle {
+    font-size: 1.2rem;
+    color: #8b4513;
+    opacity: 0.8;
+}
+
+.promises-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.promise-item {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(255, 182, 193, 0.2);
+    border: 1px solid #ffd700;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    animation: slideInUp 0.6s ease-out both;
+}
+
+.promise-item:nth-child(1) { animation-delay: 0.2s; }
+.promise-item:nth-child(2) { animation-delay: 0.4s; }
+.promise-item:nth-child(3) { animation-delay: 0.6s; }
+.promise-item:nth-child(4) { animation-delay: 0.8s; }
+.promise-item:nth-child(5) { animation-delay: 1s; }
+
+.promise-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.3);
+}
+
+.promise-drawing {
+    font-size: 3rem;
+    flex-shrink: 0;
+    animation: bounce 2s infinite;
+}
+
+.promise-content h3 {
+    color: #ff6b95;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.promise-content p {
+    color: #8b4513;
+    opacity: 0.8;
+    line-height: 1.5;
+}
+
+.empty-promise {
+    background: rgba(255, 255, 255, 0.7);
+    border-style: dashed;
+}
+
+.empty-promise .promise-content h3 {
+    color: #8b4513;
+}
+
+.back-btn {
+    background: linear-gradient(135deg, #e6e6fa, #d8bfd8);
+    border: none;
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    color: #8b4513;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 auto;
+}
+
+.back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 230, 250, 0.3);
+}
+
+/* 动画定义 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+    70% {
+        transform: scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 53%, 80%, 100% {
+        transform: translate3d(0, 0, 0);
+    }
+    40%, 43% {
+        transform: translate3d(0, -8px, 0);
+    }
+    70% {
+        transform: translate3d(0, -4px, 0);
+    }
+    90% {
+        transform: translate3d(0, -2px, 0);
+    }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .site-title {
+        font-size: 2rem;
+        letter-spacing: 2px;
+    }
+    
+    .days-counter {
+        font-size: 3rem;
+    }
+    
+    .counter-card {
+        padding: 20px;
+        margin: 30px 0;
+    }
+    
+    .promises-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .promise-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .expectations-title {
+        font-size: 2rem;
+    }
+    
+    .unlock-btn {
+        padding: 12px 30px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .page {
+        padding: 15px;
+    }
+    
+    .site-title {
+        font-size: 1.8rem;
+    }
+    
+    .days-counter {
+        font-size: 2.5rem;
+    }
+    
+    .quote-text {
+        font-size: 1.1rem;
+    }
+    
+    .expectations-title {
+        font-size: 1.8rem;
+    }
+}
